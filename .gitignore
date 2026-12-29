@@ -1,0 +1,25 @@
+# Vivado generated files
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.gen/
+*.srcs/
+*.jou
+*.log
+*.str
+*.xpr
+*.xml
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.wdb
+.Xil/
+vivado*.backup.*
+webtalk*
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
